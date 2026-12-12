@@ -1,0 +1,21 @@
+name: Idea
+description: Something the engine should do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you are trying to make
+      description: The game, and what is in the way today
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+    validations:
+      required: true
+  - type: textarea
+    id: others
+    attributes:
+      label: How other tools do it

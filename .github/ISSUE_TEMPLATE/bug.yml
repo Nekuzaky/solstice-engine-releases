@@ -1,0 +1,46 @@
+name: Problem
+description: Something does not work as the documentation says
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown at the bottom left of the welcome screen
+      placeholder: 0.3.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: And what you expected. A screenshot helps. Hide personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Create a 3D project
+        2. Select the cube
+        3. …
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options: [Editor, Running a game in the editor, Exported game, Multiplayer, Update, Documentation, Other]
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Windows version and graphics card
+      placeholder: Windows 11, GeForce RTX 3060
+  - type: textarea
+    id: console
+    attributes:
+      label: Messages of the Console tab
+      render: text
