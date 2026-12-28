@@ -9,7 +9,7 @@ Simple to pick up, good-looking by default, and fast.
 
 [![Latest version](https://img.shields.io/github/v/release/Nekuzaky/solstice-engine-releases?label=version&color=ec7a34)](https://github.com/Nekuzaky/solstice-engine-releases/releases/latest)
 ![Windows 10 and 11](https://img.shields.io/badge/editor-Windows%2010%20%7C%2011-0078d4)
-![Games for Windows and browsers](https://img.shields.io/badge/games-Windows%20%7C%20web-3a3f47)
+![Games for Windows, Linux and browsers](https://img.shields.io/badge/games-Windows%20%7C%20Linux%20%7C%20web-3a3f47)
 [![License: proprietary](https://img.shields.io/badge/license-proprietary-lightgrey)](LICENSE)
 
 **[Download](https://github.com/Nekuzaky/solstice-engine-releases/releases/latest)** · **[Documentation](https://solstice-engine.nekuzaky.com/docs/)** · **[Website](https://solstice-engine.nekuzaky.com/)** · **[Report a problem](https://github.com/Nekuzaky/solstice-engine-releases/issues/new/choose)**
@@ -33,7 +33,7 @@ Simple to pick up, good-looking by default, and fast.
 - **Playing together**, on a local network or far away.
 - **AI agents** can build, test and look at a game with you, over MCP.
 - **A free library** of models, materials and sounds, and packages to share your own.
-- **Export in one click** to Windows, or to a page that runs in a browser, phones included.
+- **Export in one click** to Windows, to Linux, or to a page that runs in a browser, phones included.
 
 <table>
   <tr>
@@ -64,7 +64,7 @@ Simple to pick up, good-looking by default, and fast.
 It needs Windows 10 or 11 and a graphics card with DirectX 12 or Vulkan. The program is not signed, so Windows may ask
 for a confirmation the first time. New versions are offered on the welcome screen.
 
-What makes games for browsers comes from the internet the first time that you export for them.
+What makes games for browsers and for Linux comes from the internet the first time that you export for them.
 
 ## A first script
 
@@ -88,7 +88,7 @@ The [documentation](https://solstice-engine.nekuzaky.com/docs/) is on the websit
 
 ## Known limits
 
-- The editor is for Windows. It can also make games for Linux, but what it downloads for that is not online yet.
+- The editor is for Windows. It makes the games for Linux too, but one with gameplay in Rust needs that code built on a Linux computer.
 - The example games in these pictures are not part of the download.
 - Before version 1.0, expect changes, and keep copies of your projects. The editor makes one by itself when a project
   comes from an older version.

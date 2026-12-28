@@ -8,7 +8,7 @@ how existing projects behave: keep a copy of yours.
 The largest version so far. In short:
 
 - **A new editor**: panels as cards, one bar for everything, first steps that show where to click, versions of a project, and several people in the same scene.
-- **Games for browsers and phones**, as well as Windows: what they need comes the first time that you export for them.
+- **Games for browsers, phones and Linux**, as well as Windows: what they need comes the first time that you export for them.
 - **A picture that looks real**: bounced light, light that is ready, surfaces, terrain, water, weather and many effects.
 - **2D as complete as 3D**: lights, masks, sprites in parts, tiles that choose themselves, maps from Tiled.
 - **44 motions ready to use**, and characters that look at you and fall like dolls.
