@@ -56,7 +56,7 @@ Simple to pick up, good-looking by default, and fast.
 
 ## Install
 
-1. Download `solstice-…-setup.exe` from the [latest release](https://github.com/Nekuzaky/solstice-engine-releases/releases/latest).
+1. Download [`solstice-setup.exe`](https://github.com/Nekuzaky/solstice-engine-releases/releases/latest/download/solstice-setup.exe).
 2. Open it and click **Install**. It does not ask for an administrator.
 3. Create your account the first time: it is free and opens in the browser. You stay signed in, the
    editor works 30 days without internet, and the games that you make ask for nothing.
