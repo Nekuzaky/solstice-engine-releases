@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Documentation
-    url: https://github.com/Nekuzaky/solstice-engine-releases/blob/main/docs/README.md
+    url: https://solstice-engine.nekuzaky.com/docs/
     about: Guides, references and troubleshooting
   - name: Security problem
     url: https://github.com/Nekuzaky/solstice-engine-releases/security/advisories/new
