@@ -16,7 +16,7 @@ The largest version so far. In short:
 - **A free library** of models, materials and sounds, and packages to share your own.
 - **A lighter engine**: 65 MB to install.
 
-**The editor now needs an account**, free, made in the browser the first time. It then works 30 days without internet, and the games you make ask for nothing.
+**The editor now needs an account**, free, made in the browser the first time. You stay signed in, even a year without internet, and the games you make ask for nothing.
 
 The full list is in the editor, on the welcome screen, under **What's new**.
 
