@@ -58,8 +58,8 @@ Simple to pick up, good-looking by default, and fast.
 
 1. Download `solstice-…-setup.exe` from the [latest release](https://github.com/Nekuzaky/solstice-engine-releases/releases/latest).
 2. Open it and click **Install**. It does not ask for an administrator.
-3. Create your account the first time: it is free and opens in the browser. You stay signed in, even a
-   year without internet, and the games that you make ask for nothing.
+3. Create your account the first time: it is free and opens in the browser. You stay signed in, the
+   editor works 30 days without internet, and the games that you make ask for nothing.
 
 It needs Windows 10 or 11 and a graphics card with DirectX 12 or Vulkan. The program is not signed, so Windows may ask
 for a confirmation the first time. New versions are offered on the welcome screen.
