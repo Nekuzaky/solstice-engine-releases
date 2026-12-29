@@ -7,7 +7,7 @@ body:
     attributes:
       label: Version
       description: Shown at the bottom left of the welcome screen
-      placeholder: 0.4.0
+      placeholder: 0.4.1
     validations:
       required: true
   - type: textarea

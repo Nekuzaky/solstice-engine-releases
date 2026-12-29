@@ -89,6 +89,8 @@ The [documentation](https://solstice-engine.nekuzaky.com/docs/) is on the websit
 ## Known limits
 
 - The editor is for Windows. It makes the games for Linux too, but one with gameplay in Rust needs that code built on a Linux computer.
+- Version 0.4.1 makes games for Windows and for browsers. What makes the ones for Linux is still to come for this version;
+  0.4.0 has it.
 - Not tried yet: Windows 10, a real phone, a real gamepad, Firefox and Safari.
   [What was tried, and on what](https://solstice-engine.nekuzaky.com/docs/exporting-a-game.html#what-was-tried).
 - The example games in these pictures are not part of the download.
