@@ -29,6 +29,8 @@ Simple to pick up, good-looking by default, and fast.
 - **Go back in time.** Rewind the game to see what happened, value by value.
 - **2D and 3D.** Lights, masks, sprites in parts and tiles that choose themselves, or terrain, models, physics and
   characters that walk, look at you and fall like dolls.
+  Cables, liquids, and things that break in stages.
+- **Sound** of its own: music on the beat, sounds made with nodes, and an option for headphones.
 - **Animation.** State machines, keys on a timeline, cutscenes, and 44 motions ready to use.
 - **Playing together**, on a local network or far away.
 - **AI agents** can build, test and look at a game with you, over MCP.

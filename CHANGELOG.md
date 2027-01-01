@@ -3,6 +3,58 @@
 Versions follow [Semantic Versioning](https://semver.org). Before 1.0, a new minor version may change
 how existing projects behave: keep a copy of yours.
 
+## [0.5.0] - 2027-01-01
+
+A large version: the engine has its own sound system, runs scripts much faster, and gains 2D physics, cables, liquids and packages.
+
+### Added
+- **Grab a body by a place**: `grab` and `release` in scripts and graphs. `hold` then pulls that place with a limited force: crates drag, doors swing from their handle, drawers slide out.
+- **Packages kept on your computer**: a package is downloaded once, then **Packages > On this computer** adds it to any project, without the network.
+- **A Packages folder in Content**, one folder for each package, shown only in projects that have some.
+- **`wait(2)` in the middle of a script**: the function stops there and goes on later with its variables, while the game goes on.
+- **Pictures of the scenes** in Check: every scene is drawn and compared with the picture of the last time, and what changed is shown.
+- **Mistakes found before playing**: a line of a script that cannot work is underlined while you write, with the reason: an unknown function, a text given in place of a number, a name that is nowhere.
+- **Help for scripts in VS Code**: suggestions, remarks, definitions and new names, from **Preferences > Code editor**. Nothing is downloaded.
+- **Data sheets**: write items, levels or lines once, in a table, and read them from scripts and objects. The code editor knows their names and their fields.
+- **Mods made by players**, if you allow them in **Project settings > Mods**: new files or files in place of yours, folder by folder. Their scripts reach neither the network nor the computer, and do not write the saved games.
+- **Music on the beat**: give its tempo to a music, and scripts hear each beat with `on_beat`. Sounds start, and musics change, exactly at the next beat or bar.
+- **Sounds made with nodes**: engines, wind, alarms, worked out while they play and changed by scripts with `set_sound`.
+- **Headphones**, in the options of a game: the sounds of the world are in front, behind, above and below.
+- `--record` also writes the sound of the film.
+- **Tools of the editor in Rust**: windows, imports of new kinds of files and answers to what happens in the editor, each action being one step of Undo.
+- **Breakpoints in the code of the game** from VS Code: **Window > Debug the game code in VS Code** writes what it needs.
+- **Drawings made of lines (.svg)** as pictures everywhere: sharp at every size in the interface, a texture on sprites and objects.
+- **Shaders on the interface**, with nodes or in code: wipe, shine, dissolve, round progress, or your own.
+- **Chinese, Japanese and Korean** are typed with the input method of the computer, in games and in the editor.
+- **Screen readers** on Windows: they read the menus and the interface of a game, and `tell_reader("…")` tells what only the picture shows.
+- **What fills the graphics card**, by name, in the Memory page of the Profiler.
+- **Your picture in the editor**: the one of your account is on the welcome screen and at the top right, with your profile and your crash reports behind it.
+- **Pictures in Work together**: friends see it next to what you hold and where you are, only if you turn on **They see my picture**.
+- **A physics for 2D games**, that only knows the plane of the screen. New 2D projects use it; older scenes keep theirs until you turn it on.
+- **Cables, ropes and chains** that hang, lie on the ground, pull what they hold and can break.
+- **Things that break in stages**: health, cracks, pieces that break again.
+- **Liquids** made of grains: they pour, fill, run down slopes and carry what is light.
+- **Bodies that move with their animation** and turn with it, and four script functions to build motion matching as a package.
+- **Hair** in long strands.
+- **Weather on things**, **ground that keeps marks**, and waves that bodies make in water.
+- **Exact glass**, for panes and smoke that cross each other, and a **drawn style** with outlines.
+- **Light files of real lamps (.ies)**, **fog zones** and **reflection zones**.
+- **Particles on the graphics card**, up to 500,000 for an emitter, and **shaders that calculate**.
+- **Large pictures come little by little**, under a limit of memory, and very large models are read piece by piece.
+
+### Changed
+- **Scripts run about six times faster**: they are prepared for a machine of our own before the game begins.
+- **The engine has its own sound system**, from the files to the speakers.
+- **Scripts run in the order of their objects** in the scene. This order could change from one version of the engine to the next, and a camera could be late by one picture.
+- The pieces of Bevy that the engine uses are now in its own sources, with what was changed in them.
+- **Shadows** take half the memory, stay sharp near and go farther, and many more lamps can have one.
+- The engine has its own link with its interface library and with the gamepads.
+
+### Fixed
+- Sounds on the left of a scene were louder in the right ear. They are on their own side now.
+- `text.pad(5, "")` froze the game: it now says that there is nothing to add.
+- The code editor refused some very long expressions that a game accepts.
+
 ## [0.4.1] - 2026-12-29
 
 Mostly repairs, found by a large check of the whole engine. **It is a good idea to update**: version 0.4.0 can close by itself with some joints,
